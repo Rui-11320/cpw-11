@@ -1,0 +1,38 @@
+.poster {
+  width: 100%;
+  aspect-ratio: 6 / 5;
+  background-color: #e6d2b8;
+  padding: 0 0 12% 10%;
+}
+
+.poster::before {
+  content: "";
+  position: absolute;
+  width: 46%;
+  height: 46%;
+  background-color: #2c544b;
+  top: 25%;
+  left: 7%;
+  transform: rotate(28deg);
+  z-index: 1;
+}
+
+.poster::after {
+  content: "";
+  position: absolute;
+  width: 74%;
+  height: 74%;
+  background-color: #7d2f2b;
+  border-radius: 50%;
+  top: 10.5%;
+  right: -21%;
+  z-index: 1;
+}
+
+.poster strong {
+  background-color: #e6d2b8;
+  color: #193637;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  letter-spacing: -0.02em;
+  padding: 5% 8% 6% 4%;
+}
