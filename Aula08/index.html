@@ -14,149 +14,142 @@
 
 <body>
   <main class="container">
-
-
-    <header id="home" class="row g-3 mb-4 align-items-center">
-
-      <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-          <a class="navbar-brand" href="#">Navbar scroll</a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
-            aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarScroll">
-            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#home">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#atividades">Atividades</a>
-              </li>
-              <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                  aria-expanded="false">
-                  link
-                </a>
-                <ul class="dropdown-menu">
-                  <li><a class="dropdown-item" href="#">Action</a></li>
-                  <li><a class="dropdown-item" href="#">Another action</a></li>
-                  <li>
-                    <hr class="dropdown-divider">
-                  </li>
-                  <li><a class="dropdown-item" href="#">Something else here</a></li>
-                </ul>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link disabled" aria-disabled="true">Link</a>
-              </li>
-            </ul>
-            <form class="d-flex" role="search">
-              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-              <button class="btn btn-outline-success" type="submit">Search</button>
-            </form>
+    <section id="home" class="section-space container rule">
+      <header class="row g-3 mb-4 align-items-center">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#">Menu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+              aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+              <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#atividades">Atividades</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#perguntas-frequentes">Perguntas-frequentes</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    Páginas
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Action</a></li>
+                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                    <li>
+                      <hr class="dropdown-divider">
+                    </li>
+                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link disabled" aria-disabled="true">Link</a>
+                </li>
+              </ul>
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-outline-success" type="submit">Search</button>
+              </form>
+            </div>
+          </div>
+        </nav>
+        <hr>
+        <div class="col-12 col-md-8">
+          <h1>Mostra de projetos</h1>
+          <p>Três ideias da nossa turma.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="poster position-relative overflow-hidden rounded-2 d-flex align-items-end" aria-hidden="true">
+            <strong class="position-relative z-2 d-inline-block fw-bolder lh-1">
+              Mostra<br>
+              Criativa.
+            </strong>
           </div>
         </div>
-      </nav>
+        <hr>
+      </header>
 
+    </section>
 
-      <hr>
-
-      <div class="col-12 col-md-8">
-        <h1>Mostra de projetos</h1>
-        <p>Três ideias da nossa turma.</p>
-      </div>
-
-      <div class="col-12 col-md-4">
-        <div class="poster position-relative overflow-hidden rounded-2 d-flex align-items-end" aria-hidden="true">
-          <strong class="position-relative z-2 d-inline-block fw-bolder lh-1">
-            Mostra<br>
-            Criativa.
-          </strong>
-        </div>
-      </div>
-      <hr>
-    </header>
-
-    <section id="atividades" aria-labelledby="tituloAtividades">
-      <h2 id="tituloAtividades">Atividades</h2>
+    <section id="atividades" class="section-space container rule">
+      <p class="eyebrow">01 / Experimentar</p>
+      <h2>Atividades</h2>
       <div class="row g-3">
-        <div class="col-12 col-md-4">
-          <article class="card h-100">
-            <img src="imagens/circuito.png" class="card-img-top img-fluid"
-              alt="Esquema de uma pilha ligada a uma lâmpada.">
-            <div class="card-body">
-              <h3 class="card-title h5">Circuitos</h3>
-              <p class="card-text">Descobre como acender uma lâmpada.</p>
-              <a href="#atividades" class="btn btn-outline-secondary">Saber mais</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-4">
-          <article class="card h-100">
-            <img src="imagens/jogo.png" class="card-img-top img-fluid"
-              alt="Grelha de um jogo do galo com cruzes e círculos.">
-            <div class="card-body">
-              <h3 class="card-title h5">Jogos</h3>
-              <p class="card-text">Experimenta estratégias no jogo do galo.</p>
-              <a href="#atividades" class="btn btn-outline-secondary">Saber mais</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-12 col-md-4">
-          <article class="card h-100">
-            <img src="imagens/enquadramento.png" class="card-img-top img-fluid"
-              alt="Grelha de enquadramento com um círculo num dos cruzamentos.">
-            <div class="card-body">
-              <h3 class="card-title h5">Fotografia</h3>
-              <p class="card-text">Explora diferentes formas de enquadrar uma imagem.</p>
-              <a href="#atividades" class="btn btn-outline-secondary">Saber mais</a>
-            </div>
-          </article>
-        </div>
-        <div class="row g-3">
-          <div class="col-md-4">
-            <div class="border p-3 cartao1">
-              <article class="card h-100">
-                <img src="imagens/projeto-1.png" class="card-img-top img-fluid"
-                  alt="Esquema: uma ideia passa por um teste e por uma melhoria.">
-                <div class="card-body">
-                  <h2 class="card-title h5">Nome do projeto</h2>
-                  <p class="card-text">Uma frase sobre o que o projeto faz.</p>
-                </div>
-              </article>
-            </div>
+        <div class="col-md-4">
+          <div class="border p-3 cartao1">
+            <article class="card h-100">
+              <img src="imagens/circuito.png" class="card-img-top img-fluid"
+                alt="Esquema: uma ideia passa por um teste e por uma melhoria.">
+              <div class="card-body">
+                <h2 class="card-title h5">Circuitos</h2>
+                <p class="card-text">Descobre como acender uma lâmpada.</p>
+              </div>
+            </article>
           </div>
-          <div class="col-md-4">
-            <div class="border p-3 cartao1">
-              <article class="card h-100">
-                <img src="imagens/projeto-1.png" class="card-img-top img-fluid"
-                  alt="Esquema: uma ideia passa por um teste e por uma melhoria.">
-                <div class="card-body">
-                  <h2 class="card-title h5">Nome do projeto</h2>
-                  <p class="card-text">Uma frase sobre o que o projeto faz.</p>
-                </div>
-              </article>
-            </div>
-          </div>
+        </div>
 
-          <hr>
-          
-          <div class="col-md-4">
-            <div class="border p-3 cartao1">
-              <article class="card h-100">
-                <img src="imagens/mostra.png" class="card-img-top img-fluid"
-                  alt="Esquema: uma ideia passa por um teste e por uma melhoria.">
-                <div class="card-body">
-                  <h2 class="card-title h5">Nome do projeto</h2>
-                  <p class="card-text">Uma frase sobre o que o projeto faz.</p>
-                </div>
-              </article>
-            </div>
+        <div class="col-md-4">
+          <div class="border p-3 cartao1">
+            <article class="card h-100">
+              <img src="imagens/enquadramento.png" class="card-img-top img-fluid"
+                alt="Esquema: uma ideia passa por um teste e por uma melhoria.">
+              <div class="card-body">
+                <h2 class="card-title h5">Fotografia</h2>
+                <p class="card-text">Diferentes formas de enquadrar uma imagem.</p>
+              </div>
+            </article>
           </div>
+        </div>
+
+
+
+        <div class="col-md-4">
+          <div class="border p-3 cartao1">
+            <article class="card h-100">
+              <img src="imagens/jogo.png" class="card-img-top img-fluid"
+                alt="Esquema: uma ideia passa por um teste e por uma melhoria.">
+              <div class="card-body">
+                <h2 class="card-title h5">Jogo</h2>
+                <p class="card-text">Experimenta estratégias no jogo do galo.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <hr>
+
+
+
+
+    <section id="Perguntas-frequentes" class="section-space container rule" padding-block:0.5rem>
+      <div class="row g-4">
+        <div class="col-md-5">
+          <p class="eyebrow">03 / Saber mais</p>
+          <h2>Antes de participar.</h2>
+        </div>
+        <div class="col-md-7">
+          <details>
+            <summary>Preciso de experiência?</summary>
+            <p>Não. As oficinas foram pensadas para experimentar e aprender em conjunto.</p>
+          </details>
+          <details>
+            <summary>Posso apresentar um projeto?</summary>
+            <p>Sim. Escolhe um trabalho teu e prepara uma demonstração curta.</p>
+          </details>
+          <details>
+            <summary>Como funciona esta página?</summary>
+            <p>Esta é uma demonstração da navbar da Aula 8 de CSS. Experimenta as ligações do menu e reduz a largura da
+              janela.</p>
+          </details>
         </div>
       </div>
     </section>
+
   </main>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
