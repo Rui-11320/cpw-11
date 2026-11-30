@@ -9,6 +9,21 @@ h1 {
     font-family: Georgia, serif;
 }
 
+
+#galeria { 
+  max-width: 48rem; 
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+  body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background-color: #eeebe8a8;
+  }
+
 .poster {
   width: 100%;
   aspect-ratio: 6 / 5;
