@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-PT">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Nome do site]</title>
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="bootstrap/bootstrap.bundle.min.js" defer></script>
+</head>
+
+<body>
+
+  <section id="home" class="section-space container rule">
+
+    <header class="row g-3 mb-4 align-items-center">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Menu</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+            aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#atividades">Atividades</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#antes-de-participar">Antes de Participar</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#galeria">Galeria</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Páginas
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Link</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+      <hr>
+
+      <!-- Imagem inicial -->
+      <div class="col-12 col-md-8">
+        <h1>Mostra de projetos</h1>
+        <p>Três ideias da nossa turma.</p>
+        <a class="acao" href="#destaques">Explorar os destaques</a>
+      </div>
+      <div class="col-12 col-md-4">
+        <img class="foto-capa" src="img/capa.png" alt="Imagem provisória da apresentação">
+      </div>
+      </div>
+      <hr>
+    </header>
+  </section>
+
+
+  <main class="pagina">
+    <!-- Trabalha o alinhamento do texto e da imagem neste bloco. -->
+
+    <section id="destaques" aria-labelledby="titulo-destaques" class="section-space container rule">
+
+      <h2 id="titulo-destaques">[Três destaques do tema]</h2>
+      <!-- Acrescenta as classes Bootstrap de grelha e de cartão nos elementos que já existem. -->
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="border p-3 cartao1">
+            <article class="card h-100">
+              <img class="foto-cartao" src="img/destaque-1.png" alt="Imagem provisória do destaque 1">
+              <div class="conteudo-cartao">
+                <h3>[Título do destaque 1]</h3>
+                <p>[Explica em duas frases o que vale a pena descobrir.]</p>
+                <a href="#galeria" class="btn btn-primary stretched-link">Galeria</a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="border p-3 cartao1" class="card h-100">
+            <article class="card h-100">
+              <img class="foto-cartao" src="img/destaque-2.png" alt="Imagem provisória do destaque 2">
+              <div class="conteudo-cartao">
+                <h3>[Título do destaque 2]</h3>
+                <p>[Explica em duas frases o que vale a pena descobrir.]</p>
+                <a href="#galeria" class="btn btn-primary stretched-link">Galeria</a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="border p-3 cartao1" class="card h-100">
+            <article class="card h-100">
+              <img class="foto-cartao" src="img/destaque-3.png" alt="Imagem provisória do destaque 3">
+              <div class="conteudo-cartao">
+                <h3>[Título do destaque 3]</h3>
+                <p>[Explica em duas frases o que vale a pena descobrir.]</p>
+                <a class="ligacao-cartao btn btn-primary" href="#galeria">Explorar a galeria</a>
+            </article>
+          </div>
+        </div>
+
+      </div>
+      <br>
+      <hr>
+    </section>
+
+    <!-- Bloco da galeria -->
+
+
+
+    <section id="galeria" aria-labelledby="titulo-galeria" class="section-space container rule">
+
+      <h2 id="titulo-galeria">Galeria</h2>
+      <div id="galeria-tema" class="carousel slide" aria-label="Galeria do tema">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/destaque-1.png" class="d-block w-100 img-fluid"
+                alt="Imagem provisória do destaque 1">
+              <figcaption>[Legenda da imagem 1]</figcaption>
+            </figure>
+          </div>
+          <div class="carousel-item">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/destaque-2.png" class="d-block w-100 img-fluid"
+                alt="Imagem provisória do destaque 2">
+              <figcaption>[Legenda da imagem 2]</figcaption>
+            </figure>
+          </div>
+          <div class="carousel-item">
+            <figure class="diapositivo">
+              <img class="foto-galeria" src="img/destaque-3.png" class="d-block w-100 img-fluid"
+                alt="Imagem provisória do destaque 3">
+              <figcaption>[Legenda da imagem 3]</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="mt-3">
+          <button class="btn btn-outline-primary" type="button" data-bs-target="#galeria-tema"
+            data-bs-slide="prev">Anterior</button>
+          <button class="btn btn-outline-primary" type="button" data-bs-target="#galeria-tema"
+            data-bs-slide="next">Seguinte</button>
+        </div>
+      </div>
+
+    </section>
+
+
+
+
+
+
+
+    <section id="duvidas" class="section-space container rule">
+      <hr>
+      <h2 id="titulo-duvidas">Perguntas frequentes</h2>
+      <div class="accordion" id="perguntas">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
+              data-bs-target="#resposta-1" aria-expanded="false" aria-controls="resposta-1">
+              [Pergunta 1 sobre o tema]
+            </button>
+          </h3>
+          <div id="resposta-1" class="accordion-collapse collapse" data-bs-parent="#perguntas">
+            <div class="accordion-body">[Resposta curta à pergunta 1.]</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
+              data-bs-target="#resposta-2" aria-expanded="false" aria-controls="resposta-2">
+              [Pergunta 2 sobre o tema]
+            </button>
+          </h3>
+          <div id="resposta-2" class="accordion-collapse collapse" data-bs-parent="#perguntas">
+            <div class="accordion-body">[Resposta curta à pergunta 2.]</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
+              data-bs-target="#resposta-3" aria-expanded="false" aria-controls="resposta-3">
+              [Pergunta 3 sobre o tema]
+            </button>
+          </h3>
+          <div id="resposta-3" class="accordion-collapse collapse" data-bs-parent="#perguntas">
+            <div class="accordion-body">[Resposta curta à pergunta 3.]</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <hr>
+  <footer class="rodape section-space container rule">
+    <p>[Nome do site] · [Autor/a]</p>
+    <p>[Créditos das imagens: autor e origem, ou indicação de fotografia própria.]</p>
+    <a href="#inicio">Voltar ao início</a>
+  </footer>
+</body>
+
+</html>

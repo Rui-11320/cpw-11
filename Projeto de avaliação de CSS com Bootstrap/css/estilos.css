@@ -1,0 +1,29 @@
+/* Projeto de CSS · Escreve aqui as tuas regras. Esta folha é carregada depois do Bootstrap. */
+
+/* -----1. Navbar; Imagem inicial -----*/
+
+
+
+
+/* 2. Galeria */
+#galeria { 
+  max-width: 48rem; 
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 3. Configuração das seções */
+.section-space {
+    padding-block:0.5rem
+}
+
+
+/* 4. Apresentação com Flexbox */
+
+/* 5. Grelha e cartões */
+
+/* 6. Imagens e legendas */
+
+/* 7. Navbar, perguntas e controlos da galeria */
+
+/* 8. Estados de interação e ajustes para diferentes ecrãs */

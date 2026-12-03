@@ -1,0 +1,16 @@
+PROJETO DE CSS COM BOOTSTRAP
+
+Extrai a pasta completa. Abre index.html no navegador e a pasta no VS Code.
+O Bootstrap utilizado na Aula 08 está incluído. Podes trabalhar sem Internet.
+
+index.html          Estrutura, textos provisórios e componentes interativos.
+css/estilos.css     Folha de estilos para as tuas regras.
+img/                Capa e três destaques. A galeria reutiliza os três destaques.
+bootstrap/          Ficheiros da framework já ligados ao HTML.
+
+Escolhe um dos 52 temas do enunciado. Substitui os textos entre parênteses retos.
+Podes substituir os quatro PNG por ficheiros com os mesmos nomes. Para usares
+JPG ou WebP, guarda-os em img/ e atualiza os caminhos src no index.html.
+Atualiza o texto alt de cada imagem, incluindo as imagens repetidas na galeria.
+Acrescenta classes Bootstrap aos elementos existentes e escreve o teu CSS.
+Consulta a sequência de requisitos e a cotação no enunciado.
