@@ -1,209 +1,51 @@
-/* GAME ZONE — estilos personalizados sobre o Bootstrap */
+/* Projeto de CSS · Escreve aqui as tuas regras. Esta folha é carregada depois do Bootstrap. */
 
-:root {
-  --fundo: #090b18;
-  --fundo-secundario: #11152a;
-  --cartao: #171c35;
-  --texto: #f4f5ff;
-  --texto-suave: #b8bfd8;
-  --roxo: #9b70ff;
-  --azul: #48c8ff;
-  --borda: rgba(159, 130, 255, 0.25);
-}
+/* -----1. Navbar; Imagem inicial -----*/
 
-html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
 
-body {
-  margin: 0;
-  background: var(--fundo);
-  color: var(--texto);
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  line-height: 1.65;
+
+
+/* 2. Galeria */
+#galeria {
+    max-width: 48rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.navbar-game {
-  background: rgba(9, 11, 24, 0.97);
-  border-bottom: 1px solid var(--borda);
+/* 3. Configuração das seções */
+.section-space {
+    padding-block: 0.5rem
 }
 
-.navbar-brand {
-  color: var(--texto);
-  letter-spacing: .08em;
-  font-size: 1.35rem;
-}
-.navbar-brand span { color: var(--azul); }
-.navbar-game .nav-link { color: var(--texto-suave); padding-inline: .85rem; }
-.navbar-game .nav-link:hover,
-.navbar-game .nav-link:focus { color: var(--azul); }
-.navbar-game .navbar-toggler { border-color: var(--borda); }
-.navbar-game .navbar-toggler:focus { box-shadow: 0 0 0 .2rem rgba(155,112,255,.45); }
 
-.section-space { padding-block: 4rem; }
+/* 4. Apresentação com Flexbox */
 
-.hero-layout {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2rem;
-}
-.hero-texto, .hero-imagem { width: 100%; min-width: 0; }
-.hero-texto { align-self: center; }
-.hero-texto h1 {
-  max-width: 14ch;
-  margin: .4rem 0 1rem;
-  font-size: clamp(2.4rem, 7vw, 4.7rem);
-  line-height: 1.08;
-  font-weight: 800;
-  letter-spacing: -.045em;
-}
-.hero-texto h1 span {
-  color: var(--azul);
-  text-shadow: 0 0 28px rgba(72,200,255,.22);
-}
-.hero-intro { max-width: 42rem; color: var(--texto-suave); font-size: 1.08rem; }
-.eyebrow {
-  margin-bottom: .6rem;
-  color: var(--azul);
-  font-size: .78rem;
-  font-weight: 800;
-  letter-spacing: .16em;
-}
-.foto-capa {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  border: 1px solid var(--borda);
-  border-radius: 1.2rem;
-  box-shadow: 0 1rem 3rem rgba(0,0,0,.3);
+/* 5. Grelha e cartões */
+.botoes {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #0d6efd;
+    --bs-btn-border-color: #0d6efd;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #0b5ed7;
+    --bs-btn-hover-border-color: #0a58ca;
+    --bs-btn-focus-shadow-rgb: 49, 132, 253;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #0a58ca;
+    --bs-btn-active-border-color: #0a53be;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: #0d6efd;
+    --bs-btn-disabled-border-color: #0d6efd;
 }
 
-.btn-game {
-  padding: .8rem 1.25rem;
-  border: 1px solid var(--roxo);
-  border-radius: 999px;
-  background: var(--roxo);
-  color: #100b20;
-  font-weight: 750;
-}
-.btn-game:hover { background: #b49aff; border-color: #b49aff; color: #100b20; }
-.btn-game:focus-visible, .btn-outline-game:focus-visible,
-a:focus-visible, button:focus-visible {
-  outline: 3px solid var(--azul);
-  outline-offset: 3px;
+/* 6. Imagens e legendas */
+
+/* 7. Navbar, perguntas e controlos da galeria */
+
+/* 8. Estados de interação e ajustes para diferentes ecrãs */
+
+details {
+    border-top: 1px dashed #bdc9c2;
+    padding: 1.1rem 0;
 }
 
-.section-heading { margin-bottom: 1.8rem; }
-.section-heading h2, #titulo-perguntas {
-  margin-bottom: .65rem;
-  font-size: clamp(1.8rem, 4vw, 2.7rem);
-  font-weight: 800;
-  letter-spacing: -.025em;
-}
-.section-heading > p:last-child, .texto-secundario { color: var(--texto-suave); }
-
-.cartao-jogo {
-  overflow: hidden;
-  border: 1px solid var(--borda);
-  border-radius: 1rem;
-  background: var(--cartao);
-  color: var(--texto);
-  transition: transform .2s ease, border-color .2s ease;
-}
-.cartao-jogo:hover { transform: translateY(-5px); border-color: var(--roxo); }
-.foto-cartao {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-}
-.cartao-jogo .card-body { padding: 1.35rem; }
-.cartao-jogo .card-title { font-size: 1.45rem; font-weight: 800; }
-.cartao-jogo .card-text { color: var(--texto-suave); }
-.etiqueta-jogo {
-  margin-bottom: .45rem;
-  color: var(--azul);
-  font-size: .7rem;
-  font-weight: 800;
-  letter-spacing: .13em;
-}
-.btn-outline-game {
-  align-self: flex-start;
-  border: 1px solid var(--roxo);
-  border-radius: 999px;
-  color: #c9b8ff;
-}
-.btn-outline-game:hover { background: var(--roxo); color: #100b20; }
-
-.secao-galeria { background: var(--fundo-secundario); }
-.carousel-game {
-  max-width: 58rem;
-  margin-inline: auto;
-  overflow: hidden;
-  border: 1px solid var(--borda);
-  border-radius: 1rem;
-  background: #080a15;
-}
-.foto-galeria {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-}
-.diapositivo { position: relative; margin: 0; }
-.diapositivo figcaption {
-  padding: 1rem 3.5rem;
-  background: #080a15;
-  color: var(--texto);
-  text-align: center;
-  font-weight: 700;
-}
-.carousel-game .carousel-indicators { margin-bottom: 4.2rem; }
-.carousel-game .carousel-control-prev,
-.carousel-game .carousel-control-next { width: 12%; }
-
-.accordion-game .accordion-item {
-  margin-bottom: .75rem;
-  overflow: hidden;
-  border: 1px solid var(--borda);
-  border-radius: .75rem;
-  background: var(--cartao);
-  color: var(--texto);
-}
-.accordion-game .accordion-button {
-  background: var(--cartao);
-  color: var(--texto);
-  font-weight: 700;
-  box-shadow: none;
-}
-.accordion-game .accordion-button:not(.collapsed) {
-  background: #292044;
-  color: #d6c7ff;
-}
-.accordion-game .accordion-button::after { filter: invert(1); }
-.accordion-game .accordion-body { color: var(--texto-suave); }
-
-.rodape {
-  padding-block: 1.6rem;
-  border-top: 1px solid var(--borda);
-  background: #070914;
-  color: var(--texto-suave);
-}
-.rodape strong { color: var(--texto); letter-spacing: .08em; }
-.rodape a { color: var(--azul); text-decoration: none; }
-.rodape a:hover { color: #a7e8ff; text-decoration: underline; }
-
-@media (min-width: 1200px) {
-  .hero-layout {
-    flex-direction: row;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 3rem;
-  }
-  .hero-texto { flex: 1 1 52%; padding-top: 1rem; }
-  .hero-imagem { flex: 1 1 48%; }
-}
-
-@media (max-width: 575.98px) {
-  .section-space { padding-block: 2.8rem; }
-  .hero-texto h1 { font-size: clamp(2.25rem, 11vw, 3.3rem); }
-  .diapositivo figcaption { padding: .8rem 2.8rem; font-size: .9rem; }
-}
