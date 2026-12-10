@@ -1,7 +1,5 @@
 /* ---------------------------------------------------------
    1. PALETA DE CORES
-   Aqui ficam as cores principais do site.
-   Para mudar uma cor em todo o site, altera o respetivo valor.
    --------------------------------------------------------- */
 
 :root {
@@ -26,7 +24,6 @@
 
 /* ---------------------------------------------------------
    2. FUNDO E TEXTOS GERAIS
-   Define as cores de base da página, títulos e parágrafos.
    --------------------------------------------------------- */
 
 body {
@@ -39,6 +36,7 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--cor-branco);
 }
 
+
 /* Texto dos parágrafos, legendas e texto secundário */
 p, figcaption, .text-secondary {
     color: var(--cor-texto);
@@ -47,7 +45,6 @@ p, figcaption, .text-secondary {
 
 /* ---------------------------------------------------------
    3. BARRA DE NAVEGAÇÃO (NAVBAR)
-   Personaliza o fundo, as ligações e o botão do menu móvel.
    --------------------------------------------------------- */
 
 .navbar,
@@ -60,7 +57,7 @@ p, figcaption, .text-secondary {
 /* Nome/marca e ligações do menu */
 .navbar .navbar-brand,
 .navbar .nav-link {
-    color: var(--cor-branco);
+    color: var(--cor-branco) !important;
 }
 
 /* Cor das ligações quando o rato passa por cima ou recebem foco */
@@ -105,7 +102,6 @@ p, figcaption, .text-secondary {
 
 /* ---------------------------------------------------------
    5. ESPAÇAMENTO DAS SECÇÕES
-   .section-space controla o espaço vertical dentro das secções.
    --------------------------------------------------------- */
 
 .section-space {
@@ -115,7 +111,7 @@ p, figcaption, .text-secondary {
 
 /* ---------------------------------------------------------
    6. GALERIA
-   Limita a largura da galeria e centra-a na página.
+   
    --------------------------------------------------------- */
 
 #galeria {
@@ -123,19 +119,19 @@ p, figcaption, .text-secondary {
     margin-left: auto;
     margin-right: auto;
 }
+#galeria p {
+    color: rgb(255, 255, 255);
+    opacity: 0.8;
+}
 
 
 /* ---------------------------------------------------------
    7. APRESENTAÇÃO COM FLEXBOX
-   Espaço reservado para organizar elementos lado a lado.
-   (Ainda não existem regras específicas nesta secção.)
    --------------------------------------------------------- */
 
 
 /* ---------------------------------------------------------
    8. GRELHA, CARTÕES E BOTÕES
-   .card e .cartao1 personalizam os cartões dos destaques.
-   .botoes e .btn-primary definem o aspeto dos botões principais.
    --------------------------------------------------------- */
 
 .card,
@@ -155,16 +151,19 @@ p, figcaption, .text-secondary {
 .btn-primary,
 .botoes {
     --bs-btn-color: #fff;
-    --bs-btn-bg: var(--cor-azul);
-    --bs-btn-border-color: var(--cor-azul);
-    --bs-btn-hover-color: #fff;
-    --bs-btn-hover-bg: #0955D8;
+    --bs-btn-color: var(--cor-azul-neon);
+    --bs-btn-border-color: var(--cor-azul-neon);
+    --bs-btn-hover-color: #000000;
+    --bs-btn-hover-bg: var(--cor-azul-neon);..
     --bs-btn-hover-border-color: var(--cor-azul-neon);
     --bs-btn-focus-shadow-rgb: 0, 200, 245;
     --bs-btn-active-color: #fff;
     --bs-btn-active-bg: #0848B8;
     --bs-btn-active-border-color: var(--cor-azul-neon);
+    --bs-btn-border-width: var(--bs-border-width);
 }
+
+
 
 /* Estilo dos botões apenas com contorno, por exemplo na galeria */
 .btn-outline-primary {
@@ -190,15 +189,11 @@ a:hover {
 
 /* ---------------------------------------------------------
    9. IMAGENS E LEGENDAS
-   Espaço reservado para definir tamanhos e apresentação
-   das imagens dos cartões, capa e galeria.
-   (Ainda não existem regras específicas nesta secção.)
    --------------------------------------------------------- */
 
 
 /* ---------------------------------------------------------
    10. FORMULÁRIOS
-   Personaliza a caixa de pesquisa e outros campos de texto.
    --------------------------------------------------------- */
 
 .form-control {
@@ -223,7 +218,6 @@ a:hover {
 
 /* ---------------------------------------------------------
    11. PERGUNTAS, GALERIA E OUTROS CONTROLOS
-   details/summary são os blocos de perguntas que abrem e fecham.
    --------------------------------------------------------- */
 
 details {
@@ -252,7 +246,6 @@ hr {
 
 /* ---------------------------------------------------------
    12. ACESSIBILIDADE E ESTADOS DE INTERAÇÃO
-   Mostra um contorno visível ao navegar com a tecla Tab.
    --------------------------------------------------------- */
 
 :focus-visible {
@@ -260,9 +253,6 @@ hr {
     outline-offset: 3px;
 }
 
-
 /* ---------------------------------------------------------
    13. AJUSTES PARA DIFERENTES ECRÃS
-   Espaço reservado para media queries (telemóvel, tablet, PC).
-   (Ainda não existem regras específicas nesta secção.)
    --------------------------------------------------------- */
