@@ -320,3 +320,64 @@ hr {
         height: 170px;
     }
 }
+
+
+/* ---------------------------------------------------------
+   15. RODAPÉ DA PÁGINA INICIAL
+   --------------------------------------------------------- */
+
+.rodape {
+    margin-top: 2rem;
+    padding: 2.5rem 0 1rem;
+    background-color: #090F28;
+    border-top: 1px solid rgba(0, 200, 245, 0.35);
+}
+
+.rodape-titulo {
+    color: var(--cor-azul-neon);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.rodape-subtitulo {
+    margin-bottom: 1rem;
+    color: var(--cor-branco);
+    font-size: 1.1rem;
+}
+
+.rodape p {
+    line-height: 1.7;
+}
+
+.rodape-links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.rodape-links li {
+    margin-bottom: 0.55rem;
+}
+
+.rodape-links a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.rodape-links a:hover,
+.rodape-links a:focus {
+    color: var(--cor-azul-neon);
+}
+
+.rodape-final {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(0, 200, 245, 0.2);
+    text-align: center;
+}
+
+.rodape-final p {
+    margin: 0;
+    font-size: 0.9rem;
+}
