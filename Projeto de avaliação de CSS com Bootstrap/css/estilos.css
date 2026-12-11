@@ -155,7 +155,7 @@ p, figcaption, .text-secondary {
     --bs-btn-color: var(--cor-azul-neon);
     --bs-btn-border-color: var(--cor-azul-neon);
     --bs-btn-hover-color: #000000;
-    --bs-btn-hover-bg: var(--cor-azul-neon);..
+    --bs-btn-hover-bg: var(--cor-azul-neon);.
     --bs-btn-hover-border-color: var(--cor-azul-neon);
     --bs-btn-focus-shadow-rgb: 0, 200, 245;
     --bs-btn-active-color: #fff;

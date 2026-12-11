@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GameVerse</title>
+    <!--<link rel="stylesheet" href="bootstrap/bootstrap.min.css">-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+    <!-- Barra de navegação -->
+    <section id="home" class="section-space container rule">
+
+        <header class="row g-3 mb-4 align-items-center">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Menu</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarScroll">
+                        <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll"
+                            style="--bs-scroll-height: 100px;">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#algo">algo1</a>
+                            </li>
+                            <li><a class="nav-link" href="#galeria">Galeria</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Páginas
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="../index.html">Página 1</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="pagina3.html">Página 3</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+            <hr>
+        </header>
+    </section>
+
+    <section id="antes-de-participar" class="section-space container rule" padding-block:0.5rem>
+        <br>
+        <hr>
+        <p class="d-inline-flex gap-1">
+            <button class="btn btn-primary" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseNestedParent" aria-expanded="false" aria-controls="collapseNestedParent">
+                Toggle parent
+            </button>
+        </p>
+
+        <div class="collapse" id="collapseNestedParent">
+            <div class="card card-body">
+                <p class="mb-2">
+                    This is the parent collapse. It can contain links, buttons, and even other collapse triggers.
+                </p>
+
+                <p class="d-inline-flex gap-1 mb-0">
+                    <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseNestedChild" aria-expanded="false" aria-controls="collapseNestedChild">
+                        Toggle nested collapse
+                    </button>
+                </p>
+
+                <div class="collapse mt-2" id="collapseNestedChild">
+                    <div class="card card-body">
+                        This is the nested collapse content.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    </main>
+    <hr>
+    <section id="Fim">
+        <footer class="rodape section-space container rule">
+            <p>[ GameVerse] · [Autor: Rui Santos Bernardino]</p>
+            <p>[Créditos das imagens: autor e origem, ou indicação de fotografia própria.]</p>
+            <a class="btn botoes" href="#home">Voltar ao início</a>
+        </footer>
+    </section>
+
+    <script src="../bootstrap/bootstrap.bundle.min.js" defer></script>
+</body>
+
+</html>
