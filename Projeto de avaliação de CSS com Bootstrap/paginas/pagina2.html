@@ -4,100 +4,189 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>GameVerse</title>
-    <!--<link rel="stylesheet" href="bootstrap/bootstrap.min.css">-->
+    <title>GameVerse | Descobre o teu próximo jogo</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="../css/estilos.css">
+    <style>
+        .hero-pagina2 {
+            background: linear-gradient(120deg, rgba(23, 107, 255, .18), rgba(146, 27, 255, .12)),
+                #090F28;
+            border: 1px solid rgba(0, 200, 245, .3);
+            border-radius: 1rem;
+            padding: clamp(2rem, 5vw, 4rem);
+        }
+        .jogo-img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+        .numero-passo {
+            display: inline-grid;
+            place-items: center;
+            width: 2.4rem;
+            height: 2.4rem;
+            border: 1px solid var(--cor-azul-neon);
+            border-radius: 50%;
+            color: var(--cor-azul-neon);
+            font-weight: 700;
+        }
+        .dica {
+            border-left: 3px solid var(--cor-azul-neon);
+            background: rgba(0, 200, 245, .07);
+            border-radius: .4rem;
+        }
+    </style>
 </head>
 
 <body>
-    <!-- Barra de navegação -->
-    <section id="home" class="section-space container rule">
+    <header id="home" class="container section-space">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="../index.html">GameVerse</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menuGameVerse" aria-controls="menuGameVerse" aria-expanded="false"
+                    aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuGameVerse">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Página inicial</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#generos">Géneros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#escolher">Como escolher?</a></li>
+                    </ul>
+                    <span class="navbar-text">O teu espaço para descobrir videojogos</span>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-        <header class="row g-3 mb-4 align-items-center">
-            <nav class="navbar navbar-expand-lg bg-body-tertiary">
-                <div class="container-fluid">
-                    <a class="navbar-brand" href="#">Menu</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false"
-                        aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="collapse navbar-collapse" id="navbarScroll">
-                        <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll"
-                            style="--bs-scroll-height: 100px;">
-                            <li class="nav-item">
-                                <a class="nav-link" href="#algo">algo1</a>
-                            </li>
-                            <li><a class="nav-link" href="#galeria">Galeria</a></li>
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
-                                    Páginas
-                                </a>
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="../index.html">Página 1</a></li>
-                                    <li>
-                                        <hr class="dropdown-divider">
-                                    </li>
-                                    <li><a class="dropdown-item" href="pagina3.html">Página 3</a></li>
-                                </ul>
-                            </li>
-                        </ul>
-                        <form class="d-flex" role="search">
-                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                            <button class="btn btn-outline-success" type="submit">Search</button>
-                        </form>
+    <main>
+        <section class="container section-space my-4">
+            <div class="hero-pagina2">
+                <span class="badge text-bg-primary mb-3">GUIA GAMEVERSE</span>
+                <h1 class="display-4 fw-bold">Há um mundo à tua espera.</h1>
+                <p class="lead mt-3 mb-4">Aventura, competição, velocidade ou exploração? Descobre diferentes
+                    géneros e encontra o tipo de jogo que combina contigo.</p>
+                <a class="btn botoes btn-lg" href="#generos">Explorar géneros</a>
+            </div>
+        </section>
+
+        <section id="generos" class="container section-space my-5" aria-labelledby="titulo-generos">
+            <div class="mb-4">
+                <p class="text-uppercase fw-semibold mb-1">Encontra o teu estilo</p>
+                <h2 id="titulo-generos" class="display-6 fw-bold">Quatro formas de jogar</h2>
+                <p> cada jogo oferece uma experiência diferente. Aqui ficam algumas sugestões para começares.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <article class="card h-100">
+                        <img src="../img/Minecraft.png" class="jogo-img" alt="Paisagem e construções de Minecraft">
+                        <div class="card-body">
+                            <span class="badge rounded-pill text-bg-success mb-2">Criatividade</span>
+                            <h3 class="h4 card-title">Construção e sobrevivência</h3>
+                            <p class="card-text">Recolhe recursos, constrói o teu abrigo e transforma um mundo de
+                                blocos numa aventura à tua maneira.</p>
+                            <p class="mb-0"><strong>Exemplo:</strong> Minecraft</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <article class="card h-100">
+                        <img src="../img/valorant.png" class="jogo-img" alt="Imagem de apresentação de Valorant">
+                        <div class="card-body">
+                            <span class="badge rounded-pill text-bg-danger mb-2">Estratégia</span>
+                            <h3 class="h4 card-title">Ação tática</h3>
+                            <p class="card-text">Coordena-te com a equipa, pensa cada jogada e usa as capacidades
+                                das personagens para cumprir objetivos.</p>
+                            <p class="mb-0"><strong>Exemplo:</strong> Valorant</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <article class="card h-100">
+                        <img src="../img/Forza.png" class="jogo-img" alt="Carro de corrida em Forza Horizon 5">
+                        <div class="card-body">
+                            <span class="badge rounded-pill text-bg-warning mb-2">Velocidade</span>
+                            <h3 class="h4 card-title">Corridas e condução</h3>
+                            <p class="card-text">Aperta o acelerador, domina curvas e participa em desafios de
+                                condução em cenários variados.</p>
+                            <p class="mb-0"><strong>Exemplo:</strong> Forza Horizon 5</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <article class="card h-100">
+                        <img src="../img/No Man's Sky.png" class="jogo-img" alt="Planeta e paisagem espacial de No Man's Sky">
+                        <div class="card-body">
+                            <span class="badge rounded-pill text-bg-info mb-2">Exploração</span>
+                            <h3 class="h4 card-title">Exploração espacial</h3>
+                            <p class="card-text">Viaja por planetas desconhecidos, descobre paisagens e explora
+                                um universo cheio de possibilidades.</p>
+                            <p class="mb-0"><strong>Exemplo:</strong> No Man's Sky</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="escolher" class="container section-space my-5" aria-labelledby="titulo-escolher">
+            <hr class="my-4">
+            <div class="row g-4 align-items-start">
+                <div class="col-12 col-lg-5">
+                    <p class="text-uppercase fw-semibold mb-1">Pequeno guia</p>
+                    <h2 id="titulo-escolher" class="display-6 fw-bold">Como escolher o próximo jogo?</h2>
+                    <p>Não sabes por onde começar? Pensa no que gostas mais de fazer quando estás a jogar.</p>
+                    <div class="dica p-3 mt-4">
+                        <strong>Dica GameVerse</strong>
+                        <p class="mb-0 mt-1">Experimenta géneros diferentes. Podes descobrir que gostas de um estilo
+                            que nunca tinhas considerado!</p>
                     </div>
                 </div>
-            </nav>
-            <hr>
-        </header>
-    </section>
-
-    <section id="antes-de-participar" class="section-space container rule" padding-block:0.5rem>
-        <br>
-        <hr>
-        <p class="d-inline-flex gap-1">
-            <button class="btn btn-primary" type="button" data-bs-toggle="collapse"
-                data-bs-target="#collapseNestedParent" aria-expanded="false" aria-controls="collapseNestedParent">
-                Toggle parent
-            </button>
-        </p>
-
-        <div class="collapse" id="collapseNestedParent">
-            <div class="card card-body">
-                <p class="mb-2">
-                    This is the parent collapse. It can contain links, buttons, and even other collapse triggers.
-                </p>
-
-                <p class="d-inline-flex gap-1 mb-0">
-                    <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#collapseNestedChild" aria-expanded="false" aria-controls="collapseNestedChild">
-                        Toggle nested collapse
-                    </button>
-                </p>
-
-                <div class="collapse mt-2" id="collapseNestedChild">
-                    <div class="card card-body">
-                        This is the nested collapse content.
+                <div class="col-12 col-lg-7">
+                    <div class="d-flex gap-3 mb-4">
+                        <span class="numero-passo">1</span>
+                        <div>
+                            <h3 class="h5 mb-1">Define o que procuras</h3>
+                            <p class="mb-0">Queres relaxar, competir, criar ou explorar?</p>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 mb-4">
+                        <span class="numero-passo">2</span>
+                        <div>
+                            <h3 class="h5 mb-1">Vê com quem podes jogar</h3>
+                            <p class="mb-0">Confirma se o jogo permite jogar sozinho ou com amigos.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 mb-4">
+                        <span class="numero-passo">3</span>
+                        <div>
+                            <h3 class="h5 mb-1">Confirma a plataforma</h3>
+                            <p class="mb-0">Verifica se está disponível para PC, consola ou outra plataforma que uses.</p>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-
+        <section class="container section-space my-5">
+            <div class="card p-4 p-md-5 text-center">
+                <h2 class="h3">A tua próxima aventura começa aqui.</h2>
+                <p class="mb-3">Volta à página inicial e espreita os jogos em destaque no GameVerse.</p>
+                <div><a class="btn botoes" href="../index.html">Voltar à página inicial</a></div>
+            </div>
+        </section>
     </main>
-    <hr>
-    <section id="Fim">
-        <footer class="rodape section-space container rule">
-            <p>[ GameVerse] · [Autor: Rui Santos Bernardino]</p>
-            <p>[Créditos das imagens: autor e origem, ou indicação de fotografia própria.]</p>
-            <a class="btn botoes" href="#home">Voltar ao início</a>
-        </footer>
-    </section>
+
+    <footer class="container section-space text-center my-4">
+        <hr>
+        <p class="mb-2">GameVerse · Autor: Rui Santos Bernardino</p>
+        <a class="btn botoes btn-sm" href="#home">Voltar ao início</a>
+    </footer>
 
     <script src="../bootstrap/bootstrap.bundle.min.js" defer></script>
 </body>
