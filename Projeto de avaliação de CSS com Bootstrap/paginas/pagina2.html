@@ -11,20 +11,21 @@
 </head>
 
 <body>
+    <!-- CABEÇALHO: logótipo e menu de navegação -->
     <header id="home" class="container section-space">
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
             <div class="container-fluid">
                 <a class="navbar-brand fw-bold" href="../index.html">GameVerse</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#menuGameVerse" aria-controls="menuGameVerse" aria-expanded="false"
-                    aria-label="Abrir menu">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuGameVerse"
+                    aria-controls="menuGameVerse" aria-expanded="false" aria-label="Abrir menu">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="menuGameVerse">
                     <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                         <li class="nav-item"><a class="nav-link" href="../index.html">Página inicial</a></li>
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#generos">Géneros</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#escolher">Como escolher?</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#generos">Géneros</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#mais-info">Como escolher?</a></li>
                     </ul>
                     <span class="navbar-text">O teu espaço para descobrir videojogos</span>
                 </div>
@@ -33,6 +34,7 @@
     </header>
 
     <main>
+        <!-- SECÇÃO 1: apresentação principal (hero) -->
         <section class="container section-space my-4">
             <div class="hero-pagina2">
                 <span class="badge text-bg-primary mb-3">GUIA GAMEVERSE</span>
@@ -43,13 +45,15 @@
             </div>
         </section>
 
+
+
+        <!-- SECÇÃO 2: apresentação dos géneros de videojogos -->
         <section id="generos" class="container section-space my-5" aria-labelledby="titulo-generos">
             <div class="mb-4">
                 <p class="text-uppercase fw-semibold mb-1">Encontra o teu estilo</p>
                 <h2 id="titulo-generos" class="display-6 fw-bold">Quatro formas de jogar</h2>
                 <p>Cada jogo oferece uma experiência diferente. Aqui ficam algumas sugestões para começares.</p>
             </div>
-
             <div class="row g-4">
                 <div class="col-12 col-md-6">
                     <article class="card h-100">
@@ -63,7 +67,6 @@
                         </div>
                     </article>
                 </div>
-
                 <div class="col-12 col-md-6">
                     <article class="card h-100">
                         <img src="../img/valorant.png" class="jogo-img" alt="Imagem de apresentação de Valorant">
@@ -76,7 +79,6 @@
                         </div>
                     </article>
                 </div>
-
                 <div class="col-12 col-md-6">
                     <article class="card h-100">
                         <img src="../img/Forza.png" class="jogo-img" alt="Carro de corrida em Forza Horizon 5">
@@ -89,10 +91,10 @@
                         </div>
                     </article>
                 </div>
-
                 <div class="col-12 col-md-6">
                     <article class="card h-100">
-                        <img src="../img/No Man's Sky.png" class="jogo-img" alt="Planeta e paisagem espacial de No Man's Sky">
+                        <img src="../img/No Man's Sky.png" class="jogo-img"
+                            alt="Planeta e paisagem espacial de No Man's Sky">
                         <div class="card-body">
                             <span class="badge rounded-pill text-bg-info mb-2">Exploração</span>
                             <h3 class="h4 card-title">Exploração espacial</h3>
@@ -105,61 +107,19 @@
             </div>
         </section>
 
-        <section class="container section-space my-5">
-            <div class="card p-4 p-md-5 text-center">
-                <h2 class="h3">A tua próxima aventura começa aqui.</h2>
-                <p class="mb-3">Volta à página inicial e espreita os jogos em destaque no GameVerse.</p>
-                <div><a class="btn botoes" href="../index.html">Voltar à página inicial</a></div>
-            </div>
-        </section>
 
-        <section id="escolher" class="container section-space my-5" aria-labelledby="titulo-escolher">
-            <hr class="my-4">
-            <div class="row g-4 align-items-start">
-                <div class="col-12 col-lg-5">
-                    <p class="text-uppercase fw-semibold mb-1">Pequeno guia</p>
-                    <h2 id="titulo-escolher" class="display-6 fw-bold">Como escolher o próximo jogo?</h2>
-                    <p>Não sabes por onde começar? Pensa no que gostas mais de fazer quando estás a jogar.</p>
-                    <div class="dica p-3 mt-4">
-                        <strong>Dica GameVerse</strong>
-                        <p class="mb-0 mt-1">Experimenta géneros diferentes. Podes descobrir que gostas de um estilo
-                            que nunca tinhas considerado!</p>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-7">
-                    <div class="d-flex gap-3 mb-4">
-                        <span class="numero-passo">1</span>
-                        <div>
-                            <h3 class="h5 mb-1">Define o que procuras</h3>
-                            <p class="mb-0">Queres relaxar, competir, criar ou explorar?</p>
-                        </div>
-                    </div>
-                    <div class="d-flex gap-3 mb-4">
-                        <span class="numero-passo">2</span>
-                        <div>
-                            <h3 class="h5 mb-1">Vê com quem podes jogar</h3>
-                            <p class="mb-0">Confirma se o jogo permite jogar sozinho ou com amigos.</p>
-                        </div>
-                    </div>
-                    <div class="d-flex gap-3 mb-4">
-                        <span class="numero-passo">3</span>
-                        <div>
-                            <h3 class="h5 mb-1">Confirma a plataforma</h3>
-                            <p class="mb-0">Verifica se está disponível para PC, consola ou outra plataforma que uses.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+       
 
+
+
+        <!-- SECÇÃO 3: guia de escolha com painéis Collapse aninhados -->
         <section id="mais-info" class="container section-space my-5" aria-labelledby="titulo-mais-info">
             <hr class="my-4">
             <div class="text-center mb-4">
                 <p class="text-uppercase fw-semibold mb-1">Descobre mais</p>
-                <h2 id="titulo-mais-info" class="display-6 fw-bold">Queres saber mais sobre videojogos?</h2>
-                <p>Abre os painéis para encontrares mais informações.</p>
+                <h2 id="titulo-mais-info" class="display-6 fw-bold">Como escolher o próximo jogo?</h2>
+                <p>Não sabes por onde começar? Descobre algumas dicas para escolheres o teu próximo jogo.</p>
             </div>
-
             <p class="d-inline-flex gap-1">
                 <button class="btn botoes" type="button" data-bs-toggle="collapse"
                     data-bs-target="#collapseGameVerseParent" aria-expanded="false"
@@ -167,22 +127,54 @@
                     Saber mais sobre videojogos
                 </button>
             </p>
-
             <div class="collapse" id="collapseGameVerseParent">
                 <div class="card card-body">
-                    <p class="mb-2">
-                        Os videojogos podem juntar criatividade, estratégia, competição e exploração.
-                        Há experiências para diferentes gostos e para jogar sozinho ou acompanhado.
-                    </p>
-
+                    <div class="row g-4 align-items-start">
+                        <div class="col-12 col-lg-5">
+                            <p class="text-uppercase fw-semibold mb-1">Pequeno guia</p>
+                            <h2 id="titulo-escolher" class="display-6 fw-bold">Como escolher o próximo jogo?</h2>
+                            <p>Não sabes por onde começar? Pensa no que gostas mais de fazer quando estás a jogar.</p>
+                            <div class="dica p-3 mt-4">
+                                <strong>Dica GameVerse</strong>
+                                <p class="mb-0 mt-1">Experimenta géneros diferentes. Podes descobrir que gostas de um
+                                    estilo
+                                    que nunca tinhas considerado!</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-7">
+                            <div class="d-flex gap-3 mb-4">
+                                <span class="numero-passo">1</span>
+                                <div>
+                                    <h3 class="h5 mb-1">Define o que procuras</h3>
+                                    <p class="mb-0">Queres relaxar, competir, criar ou explorar?</p>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-3 mb-4">
+                                <span class="numero-passo">2</span>
+                                <div>
+                                    <h3 class="h5 mb-1">Vê com quem podes jogar</h3>
+                                    <p class="mb-0">Confirma se o jogo permite jogar sozinho ou com amigos.</p>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-3 mb-4">
+                                <span class="numero-passo">3</span>
+                                <div>
+                                    <h3 class="h5 mb-1">Confirma a plataforma</h3>
+                                    <p class="mb-0">Verifica se está disponível para PC, consola ou outra plataforma que
+                                        uses.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <hr class="my-4">
+                    <p class="mb-2">Queres uma última recomendação antes de escolheres?</p>
                     <p class="d-inline-flex gap-1 mb-0">
-                        <button class="btn btn-outline-primary btn-sm" type="button"
-                            data-bs-toggle="collapse" data-bs-target="#collapseGameVerseChild"
-                            aria-expanded="false" aria-controls="collapseGameVerseChild">
+                        <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseGameVerseChild" aria-expanded="false"
+                            aria-controls="collapseGameVerseChild">
                             Ver uma última dica
                         </button>
                     </p>
-
                     <div class="collapse mt-2" id="collapseGameVerseChild">
                         <div class="card card-body">
                             Antes de começares um jogo, consulta a classificação etária, confirma os requisitos
@@ -194,14 +186,31 @@
         </section>
 
 
+        <!-- SECÇÃO 4: chamada para voltar à página inicial -->
+        <section class="container section-space my-5">
+            <div class="card p-4 p-md-5 text-center">
+                <h2 class="h3">A tua próxima aventura começa aqui.</h2>
+                <p class="mb-3">Volta à página inicial e espreita os jogos em destaque no GameVerse.</p>
+                <div><a class="btn botoes" href="../index.html">Voltar à página inicial</a></div>
+            </div>
+        </section>
+
+
+
+
+
     </main>
 
+
+
+    <!-- RODAPÉ: identificação e ligação para o início da página -->
     <footer class="container section-space text-center my-4">
         <hr>
         <p class="mb-2">GameVerse · Autor: Rui Santos Bernardino</p>
         <a class="btn botoes btn-sm" href="#home">Voltar ao início</a>
     </footer>
 
+    <!-- JAVASCRIPT: funcionalidades interativas do Bootstrap -->
     <script src="../bootstrap/bootstrap.bundle.min.js" defer></script>
 </body>
 
