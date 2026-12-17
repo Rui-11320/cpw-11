@@ -381,3 +381,260 @@ hr {
     margin: 0;
     font-size: 0.9rem;
 }
+
+
+/* ---------------------------------------------------------
+   16. NOVA IDENTIDADE VISUAL — PALETA TERRA E OLIVEIRA
+   --------------------------------------------------------- */
+
+:root {
+    color-scheme: light;
+
+    --cor-fundo: #F2EBDD;          /* Creme quente */
+    --cor-azul-neon: #A84F38;      /* Terracota: links e destaques */
+    --cor-azul: #657153;           /* Verde-azeitona: ações */
+    --cor-roxo: #8A6A3F;           /* Castanho dourado: interação */
+    --cor-branco: #28352F;         /* Verde muito escuro: títulos */
+    --cor-texto: #606B58;          /* Verde acinzentado: texto secundário */
+
+    --cor-superficie: #E7DECD;
+    --cor-superficie-escura: #344238;
+    --cor-mostarda: #D1A34A;
+
+    --bs-body-bg: var(--cor-fundo);
+    --bs-body-color: var(--cor-branco);
+    --bs-border-color: rgba(52, 66, 56, 0.22);
+    --bs-primary: var(--cor-azul);
+    --bs-link-color: var(--cor-azul-neon);
+    --bs-link-hover-color: var(--cor-roxo);
+    --bs-secondary-color: var(--cor-texto);
+    --bs-tertiary-bg: var(--cor-superficie);
+    --bs-secondary-bg: var(--cor-superficie);
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-branco);
+}
+
+h1, h2, h3, h4, h5, h6,
+.card-title, .card-text {
+    color: var(--cor-branco);
+}
+
+p, figcaption, .text-secondary {
+    color: var(--cor-texto);
+}
+
+/* Navegação */
+.navbar,
+.navbar.bg-body-tertiary {
+    background-color: var(--cor-superficie) !important;
+    border: 1px solid rgba(52, 66, 56, 0.22);
+    border-radius: 0.65rem;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .navbar-text {
+    color: var(--cor-branco) !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .navbar-brand:hover {
+    color: var(--cor-azul-neon) !important;
+}
+
+.navbar .navbar-toggler {
+    border-color: var(--cor-azul);
+}
+
+.navbar .navbar-toggler-icon {
+    filter: none;
+}
+
+.dropdown-menu {
+    background-color: var(--cor-superficie);
+    border-color: rgba(52, 66, 56, 0.25);
+}
+
+.dropdown-item {
+    color: var(--cor-branco);
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    color: var(--cor-branco);
+    background-color: rgba(101, 113, 83, 0.16);
+}
+
+/* Cartões e superfícies */
+.card,
+.cartao1,
+#mais-info .collapse .card {
+    background-color: var(--cor-superficie);
+    color: var(--cor-branco);
+    border-color: rgba(52, 66, 56, 0.22) !important;
+    border-radius: 0.65rem;
+}
+
+.card .card-body,
+.card .card-body p {
+    color: var(--cor-texto);
+}
+
+/* Botões e ligações */
+.btn-primary,
+.botoes {
+    --bs-btn-color: #FFFFFF;
+    --bs-btn-bg: var(--cor-azul);
+    --bs-btn-border-color: var(--cor-azul);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: #4F5D40;
+    --bs-btn-hover-border-color: #4F5D40;
+    --bs-btn-focus-shadow-rgb: 101, 113, 83;
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-active-bg: #46513A;
+    --bs-btn-active-border-color: #46513A;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--cor-azul-neon);
+    --bs-btn-border-color: var(--cor-azul-neon);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: var(--cor-azul-neon);
+    --bs-btn-hover-border-color: var(--cor-azul-neon);
+    --bs-btn-focus-shadow-rgb: 168, 79, 56;
+}
+
+.acao, a {
+    color: var(--cor-azul-neon);
+}
+
+.acao:hover, a:hover {
+    color: var(--cor-roxo);
+}
+
+/* Formulários */
+.form-control {
+    color: var(--cor-branco);
+    background-color: #FAF7F0;
+    border-color: rgba(52, 66, 56, 0.3);
+}
+
+.form-control::placeholder {
+    color: #78806F;
+}
+
+.form-control:focus {
+    color: var(--cor-branco);
+    background-color: #FAF7F0;
+    border-color: var(--cor-azul);
+    box-shadow: 0 0 0 0.2rem rgba(101, 113, 83, 0.18);
+}
+
+/* Separadores e elementos interativos */
+details {
+    border-top: 1px dashed rgba(52, 66, 56, 0.3);
+    color: var(--cor-texto);
+}
+
+summary {
+    color: var(--cor-branco);
+}
+
+summary:hover,
+summary:focus {
+    color: var(--cor-azul-neon);
+}
+
+hr {
+    border-color: rgba(52, 66, 56, 0.3);
+    opacity: 1;
+}
+
+:focus-visible {
+    outline-color: var(--cor-azul-neon);
+}
+
+/* Destaque principal da Página 2 */
+.hero-pagina2 {
+    background:
+        linear-gradient(120deg, rgba(101, 113, 83, 0.18), rgba(168, 79, 56, 0.12)),
+        #E7DECD;
+    border: 1px solid rgba(52, 66, 56, 0.24);
+}
+
+.numero-passo {
+    color: var(--cor-azul-neon);
+    border-color: var(--cor-azul-neon);
+}
+
+.dica {
+    background-color: rgba(209, 163, 74, 0.16);
+    border-left-color: var(--cor-mostarda);
+}
+
+#mais-info .btn-outline-primary {
+    --bs-btn-color: var(--cor-azul-neon);
+    --bs-btn-border-color: var(--cor-azul-neon);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: var(--cor-azul-neon);
+    --bs-btn-hover-border-color: var(--cor-azul-neon);
+}
+
+/* Etiquetas dos géneros: cores coordenadas com a nova paleta */
+.text-bg-primary,
+.text-bg-success,
+.text-bg-danger,
+.text-bg-info {
+    color: #FFFFFF !important;
+    background-color: var(--cor-azul) !important;
+}
+
+.text-bg-warning {
+    color: #28352F !important;
+    background-color: var(--cor-mostarda) !important;
+}
+
+.text-bg-danger {
+    background-color: var(--cor-azul-neon) !important;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: var(--cor-superficie-escura);
+    border-top-color: rgba(209, 163, 74, 0.65);
+}
+
+.rodape-titulo {
+    color: #E2B75F;
+}
+
+.rodape-subtitulo {
+    color: #F2EBDD;
+}
+
+.rodape p,
+.rodape-final p {
+    color: #D8D6C9;
+}
+
+.rodape-links a {
+    color: #D8D6C9;
+}
+
+.rodape-links a:hover,
+.rodape-links a:focus {
+    color: #E2B75F;
+}
+
+.rodape-final {
+    border-top-color: rgba(242, 235, 221, 0.2);
+}
+
+/* Rodapés simples usados nas restantes páginas */
+footer.container {
+    color: var(--cor-branco);
+}
